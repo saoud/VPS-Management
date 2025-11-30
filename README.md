@@ -1,2 +1,2 @@
 # VPS-Management
-fix dns
+vps management scripts
